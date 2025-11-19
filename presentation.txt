@@ -1,3 +1,8 @@
 Pregunta 1: 
 
 En el return esta concatenando de forma incorrecta las variables no es la estructura HTML 
+
+
+
+Punto 2:
+Tiene lógica en un archivo page y esta usando en este está usando los hooks, además retorna un id que ya fue enviado, además como no hay un producto es decir al enviar null, no retorna nada ni para el id ni para el tittle
