@@ -6,3 +6,7 @@ En el return esta concatenando de forma incorrecta las variables no es la estruc
 
 Punto 2:
 Tiene lógica en un archivo page y esta usando en este está usando los hooks, además retorna un id que ya fue enviado, además como no hay un producto es decir al enviar null, no retorna nada ni para el id ni para el tittle
+
+
+Punto 3:
+si retorna algún error el componente se daña ya que no tiene alguna validación, que analice la data
