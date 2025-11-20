@@ -10,3 +10,23 @@ Tiene lógica en un archivo page y esta usando en este está usando los hooks, a
 
 Punto 3:
 si retorna algún error el componente se daña ya que no tiene alguna validación, que analice la data
+
+-------------- Sección B ------------
+
+1. En next los archivos se ejecutan del lado del servidor, cuando se hace uso del use cliente, se especifica que el código debe ejecutarse del lado del cliente, es decir que se renderice en la web y no en el servidor, como por ejemplo con los hooks
+
+2. El layout sirve para aplicar a todos los archivos en una carpeta la misma estructura, que compartan componentes en diseño, lo que ayuda a reutilizar componentes sin tener que reescribirlos cada vez que se necesiten.
+
+3. para las rutas dinámicas en next se definen los archivos page
+
+4. Se puede hacer uso de librerías como zustand y ZodResolver
+
+5. El zodResolver sirve para hacer validaciones en los datos obtenidos de los formularios implementados y es útil para validar los datos cuando se crea un formulación con el hook de next UseForm.
+
+6. se pueden proteger las rutas en next haciendo uso de los middelware donde se debe validar el rol de un usuario por ejemplo o se puede validar si tiene un token para otorgar permisos sobre las rutas a las que se pueden acceder 
+
+7. Esto es un componente de mayor rango que sirve para la reutilización del código y de componentes en las paginas 
+
+
+
+
